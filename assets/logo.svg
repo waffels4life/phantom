@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 25 140 190" width="280" height="380">
+    <defs>
+        <linearGradient id="ghost" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#EDEAF5" stop-opacity="1"/>
+            <stop offset="0.55" stop-color="#EDEAF5" stop-opacity="0.9"/>
+            <stop offset="1" stop-color="#EDEAF5" stop-opacity="0.3"/>
+        </linearGradient>
+        <linearGradient id="eye" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#9B6BFF"/>
+            <stop offset="1" stop-color="#FF3B5C"/>
+        </linearGradient>
+        <filter id="glow" x="-150%" y="-150%" width="400%" height="400%">
+            <feGaussianBlur stdDeviation="3.5"/>
+        </filter>
+    </defs>
+
+    <rect x="143" y="37" width="94" height="94" rx="24" fill="#0B0B0F" stroke="#2E2E3A" stroke-width="2"/>
+
+    <g transform="translate(0 -4)">
+        <path d="M167 82 A23 23 0 0 1 213 82 V112 Q205.33 124 197.67 112 Q190 124 182.33 112 Q174.67 124 167 112 Z"
+              fill="url(#ghost)" stroke="url(#ghost)" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M180 75 Q181.2 82.8 189 84 Q181.2 85.2 180 93 Q178.8 85.2 171 84 Q178.8 82.8 180 75 Z"
+              fill="url(#eye)" filter="url(#glow)" opacity="0.8"/>
+        <path d="M180 75 Q181.2 82.8 189 84 Q181.2 85.2 180 93 Q178.8 85.2 171 84 Q178.8 82.8 180 75 Z"
+              fill="url(#eye)" stroke="url(#eye)" stroke-width="0.8" stroke-linejoin="round"/>
+    </g>
+
+    <text x="190" y="186" text-anchor="middle" fill="#7C78A0"
+          font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="26" font-weight="600" letter-spacing="1.5">Phantom</text>
+</svg>

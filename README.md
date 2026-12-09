@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="Phantom" width="200">
+</p>
+
 # Phantom 
 
 **Cyber Deception System.** A honeypot-based intrusion deception system built in Java.
